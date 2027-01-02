@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const pizzaPrice = this.getAttribute('data-price');
             const pizzaDesc = this.getAttribute('data-description');
             const orderMessage =
-                `Quiero ordenar:\n🍕 ${pizzaName} - $${pizzaPrice}\nDescripción: ${pizzaDesc}\n\n` +
+                `Quiero ordenar:\n ${pizzaName} - $${pizzaPrice}\nDescripción: ${pizzaDesc}\n\n` +
                 `Por favor, díganme el tiempo de entrega y el costo de envío.`;
             openWhatsappModal(orderMessage);
         });
@@ -197,7 +197,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const pizzaPrice = this.getAttribute('data-price');
             const pizzaDesc = this.getAttribute('data-description');
             const orderMessage =
-                `¡Quiero ordenar la ESPECIALIDAD DE LA CASA! 🍕\n\n🔸 ${pizzaName} - $${pizzaPrice}\n` +
+                `¡Quiero ordenar la ESPECIALIDAD DE LA CASA! \n\n🔸 ${pizzaName} - $${pizzaPrice}\n` +
                 `🔸 ${pizzaDesc}\n\n¿Cuál es el tiempo de preparación y entrega para esta especialidad?`;
             openWhatsappModal(orderMessage);
         });
