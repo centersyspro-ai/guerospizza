@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const pizzaPrice = this.getAttribute('data-price');
             const pizzaDesc = this.getAttribute('data-description');
             const orderMessage =
-                `Quiero ordenar:\n ${pizzaName} - $${pizzaPrice}\nDescripción: ${pizzaDesc}\n\n` +
+                `Quiero ordenar:\n🔸 ${pizzaName} - $${pizzaPrice}\n🔸Descripción: ${pizzaDesc}\n\n` +
                 `Por favor, díganme el tiempo de entrega y el costo de envío.`;
             openWhatsappModal(orderMessage);
         });
